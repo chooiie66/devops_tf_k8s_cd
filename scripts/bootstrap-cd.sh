@@ -38,7 +38,7 @@ if ! git -C "${ROOT_DIR}" diff --quiet -- "${OVERLAY_FILE}"; then
   git -C "${ROOT_DIR}" commit -m "chore(cd): configure initial ECR images"
 
   if [[ "${AUTO_PUSH}" == "true" ]]; then
-    git -C "${ROOT_DIR}" push origin main
+    git -C "${ROOT_DIR}" push origin master
   else
     echo "[INFO] AUTO_PUSH=false이므로 직접 git push를 실행하세요."
   fi

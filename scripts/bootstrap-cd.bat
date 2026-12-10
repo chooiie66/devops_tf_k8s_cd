@@ -43,7 +43,7 @@ if errorlevel 1 (
   if errorlevel 1 exit /b 1
 
   if /I "%AUTO_PUSH%"=="true" (
-    git -C "%ROOT_DIR%" push origin main
+    git -C "%ROOT_DIR%" push origin master
     if errorlevel 1 exit /b 1
   ) else (
     echo [INFO] AUTO_PUSH=false이므로 직접 git push를 실행하세요.

@@ -10,7 +10,7 @@ spec:
 
   source:
     repoURL: "__CD_REPO_URL__"
-    targetRevision: main
+    targetRevision: master
     path: k8s/overlays/dev
 
   destination:

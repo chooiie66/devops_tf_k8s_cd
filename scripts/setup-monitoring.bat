@@ -10,11 +10,11 @@ set "CD_BRANCH=%~3"
 
 rem 선택 인자에 기본값을 설정한다.
 if not defined CD_REPOSITORY set "CD_REPOSITORY=2gi_devops_tf_k8s_cd"
-if not defined CD_BRANCH set "CD_BRANCH=main"
+if not defined CD_BRANCH set "CD_BRANCH=master"
 
 if not defined GITHUB_OWNER (
   echo 사용법: scripts\setup-monitoring.bat GitHub_ID [CD저장소명] [브랜치]
-  echo 예시: scripts\setup-monitoring.bat my-id tf-k8s-cd main
+  echo 예시: scripts\setup-monitoring.bat my-id tf-k8s-cd master
   exit /b 1
 )
 
