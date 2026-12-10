@@ -6,7 +6,7 @@ name: CD Manifest Validation
 
 on:
   pull_request:
-    branches: [main]
+    branches: [master]
     paths:
       - "argocd/**"
       - "k8s/**"
@@ -14,7 +14,7 @@ on:
       - ".github/workflows/validate.yml"
 
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - "argocd/**"
       - "k8s/**"
