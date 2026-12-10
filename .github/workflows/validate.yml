@@ -62,9 +62,9 @@ jobs:
           set -euo pipefail
 
           kustomize build k8s/overlays/dev \
-            > /tmp/ai-cp2-15.yaml
+            > /tmp/ai-cp2-07.yaml
 
-          test -s /tmp/ai-cp2-15.yaml
+          test -s /tmp/ai-cp2-07.yaml
 
       - name: Report initial image placeholders
         run: |
@@ -93,5 +93,5 @@ jobs:
             echo "## CD Manifest 검증 완료"
             echo
             echo "- Overlay: \`k8s/overlays/dev\`"
-            echo "- Rendered lines: \`$(wc -l < /tmp/ai-cp2-15.yaml)\`"
+            echo "- Rendered lines: \`$(wc -l < /tmp/ai-cp2-07.yaml)\`"
           } >> "$GITHUB_STEP_SUMMARY"
